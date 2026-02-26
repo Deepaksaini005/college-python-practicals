@@ -1,0 +1,6 @@
+this is the text for the 
+third .py file for the 
+practicle that are given by the maam
+and this is  all in 
+python .
+ 
